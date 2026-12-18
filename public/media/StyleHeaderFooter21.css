@@ -1,0 +1,478 @@
+/*********************************
+Logo animation
+**********************************/
+
+.LogoWrapper {
+    position: relative;
+    overflow: hidden;
+    width: 0px;
+    height: 40px;
+    display: inline-block;
+    transition: 1s;
+}
+
+.LogoWrapper img {
+    height: 40px;
+}
+
+.LogoWrapperSlide {
+    width: 50px;
+}
+
+
+/*********************************
+Header
+**********************************/
+
+.navbar.navbar-dark .navbar-toggler-icon {
+    background-color: #284f9e;
+    padding: 5px;
+}
+
+#rowHeader {
+    background-color: #284f9e;
+    box-shadow: 1px 1px 12px rgba(0, 0, 0, .35);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    top: 0;
+}
+
+#rowHeaderSub {
+    background-color: #fff;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    top: 45px;
+}
+
+#rowMenuTop {
+    border-bottom: 0px;
+    margin: 2px 0 -12px 0;
+    padding-left: 0;
+    padding-right: 0;
+    float: right;
+    font-size: 0.9em;
+}
+
+#rowMenuTop .navbar-right a {
+    font-size: 0.9em;
+    color: #fff;
+}
+
+#rowMenuTop a {
+    font-weight: 300;
+    border-bottom: 0;
+}
+
+.footerInfo {
+    text-align: left;
+}
+
+
+/*------------ Header BlackBar ----------------------*/
+
+.header-logo,
+.subHeader-logo {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.header-logo .img-logo,
+.subHeader-logo .subimg-logo {
+    height: 60px;
+}
+
+.header-title {
+    vertical-align: middle;
+    display: inline-block;
+    font-size: 1.7em;
+    color: #1565c0;
+    line-height: 2em;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.header-title .CPic {
+    padding-left: 15px;
+}
+
+.header-title .CPic div {
+    background-size: contain;
+    background-position: left center;
+    max-height: 50px;
+}
+
+#HeaderBlackBar {
+    text-align: right;
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 5px;
+}
+
+
+/*------------ Search ----------------------*/
+
+.headToolBar {
+    /*width: 30%;*/
+    max-width: 350px;
+    float: right;
+    /*margin-top: 25px;*/
+}
+
+.Search {
+    text-align: center;
+}
+
+.Search .SearchText {
+    vertical-align: middle;
+    color: #ffffff;
+    margin: 0px 10px 0px 0px;
+}
+
+.Search .SearchTextBox {
+    white-space: nowrap;
+    vertical-align: middle;
+    color: #555;
+    border: 1px solid #ddd;
+    background: #ffffff;
+    -webkit-border-radius: 14px;
+    -moz-border-radius: 14px;
+    border-radius: 50px;
+}
+
+.Search .SearchTextBox input {
+    padding: 1px;
+    margin: 0px 0px 0px 12px;
+    border: 0px;
+    width: calc(100% - 35px);
+    vertical-align: middle;
+}
+
+.Search .SearchTextBox .SearchImg {
+    display: inline-block;
+    vertical-align: middle;
+    border: 0px;
+    position: relative;
+    top: -1px;
+    right: 3px;
+    font-family: 'Glyphicons Halflings';
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.SearchMenu {
+    font-size: 0.9em;
+    margin: 0px 20px 7px 20px;
+    text-align: right;
+}
+
+.SearchMenu a {
+    color: #fff;
+    margin: 0px 10px 0px 10px;
+    text-align: center;
+}
+
+.SearchMenu a:hover {
+    border-bottom: 1px dotted #ffffff;
+}
+
+.SearchMenu .icon {
+    display: inline-block;
+    vertical-align: middle;
+    background-repeat: no-repeat;
+    padding: 0 0 0 25px;
+}
+
+.SearchMenu .icon:hover {
+    border-bottom: 0px;
+}
+
+.SearchMenu .langVN {
+    background-image: url(Image/VietNam.png);
+    background-position: 0 3px;
+}
+
+.SearchMenu .langEN {
+    background-image: url(English.png);
+    background-position: 0 0px;
+    font-size: 0.9em;
+}
+
+
+/*****************************************************************/
+
+
+/*------------------------- Footer ------------------------------*/
+
+
+/*****************************************************************/
+
+#rowFooter {
+    width: 100%;
+    padding: 25px 0;
+    background-color: #284F9E;
+    -webkit-box-shadow: 0 4px 8px -8px rgba(0, 0, 0, 0.2) inset;
+    box-shadow: 0 4px 8px -8px rgba(0, 0, 0, 0.2) inset;
+    clear: both;
+}
+
+#contentHeader {
+    position: relative;
+    min-height: 50px;
+    color: #fff;
+}
+
+#contentFooter {
+    color: #fff;
+}
+
+
+/*#rowBottom {
+    padding-bottom: 20px;
+    background-color: #1565c0;
+    color: #fff;
+    -webkit-box-shadow: 0 4px 8px -8px rgb(0 0 0 / 20%) inset;
+    box-shadow: 0 4px 8px -8px rgb(0 0 0 / 20%) inset;
+}
+
+#rowBottom .CatMenu a {
+    color: #fff;
+    font-weight: 300;
+}*/
+
+.footer-logo {
+    height: 130px;
+    margin: 15px 15px 15px 15px;
+}
+
+
+/*=========================================
+                rowBottom
+ =========================================*/
+
+.KetNoi {
+    text-align: left;
+    font-size: 2.2em;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #284F9E;
+    font-weight: 600;
+}
+
+.CatMenu li {
+    margin-bottom: 5px;
+}
+
+#rowBottom {
+    padding-bottom: 3rem;
+    background-color: #FFF;
+    color: #284F9E;
+    -webkit-box-shadow: 0 4px 8px -8px rgba(0, 0, 0, 0) inset;
+    box-shadow: 0 4px 8px -8px rgba(0, 0, 0, 0) inset;
+}
+
+#rowBottom .CatMenu a {
+    color: #284F9E;
+    font-weight: 400;
+}
+
+#rowBottom .social {
+    margin: auto;
+    text-align: left;
+}
+
+#rowBottom .social li {
+    list-style: none;
+    display: inline-block;
+    padding-right: 10px;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#rowBottom .social li a {
+    color: #284F9E;
+}
+
+
+/*****************************************************************/
+
+
+/*------------------------- @media ------------------------------*/
+
+
+/*****************************************************************/
+
+
+/* Small devices (tablets) */
+
+@media (max-width: 991px) {
+    #TimeLineImage {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .rowMenuBot {
+        background: rgb(255, 255, 255);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 1) 35%, rgba(210, 225, 255, 1) 100%);
+        margin: 0px -30px;
+        padding: 0 30px;
+    }
+    #rowMenuTop {
+        padding-left: 15px;
+        padding-right: 15px;
+        float: none;
+        color: #fff;
+    }
+    #rowMenuTop a {
+        color: #fff;
+    }
+    #rowMenuTop a:hover {
+        background-color: #006daf;
+    }
+    #SearchBox {
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+    .headToolBar {
+        display: none;
+    }
+    .header-title {
+        display: block;
+        font-size: 1.4em;
+    }
+    .header-logo,
+    .subHeader-logo {
+        text-align: center;
+    }
+    .SearchMenu a {
+        color: #284f9e;
+    }
+    #rowHeader,
+    .text-logo {
+        display: none;
+    }
+    .header-logo {
+        display: none;
+    }
+    #searchIconMenu {
+        display: none;
+    }
+    #rowMenuTop .navbar-left a {
+        font-size: 1em;
+    }
+    #rowHeaderSub {
+        top: 0;
+    }
+    /* note*/
+    .navbar-expand-md .navbar-nav {
+        flex-direction: row;
+    }
+    .navbar-right {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-auto-flow: row;
+        justify-items: start;
+        width: 100%;
+        padding-bottom: 30px;
+    }
+    .SearchMenu {
+        float: none;
+        color: #284f9e;
+    }
+    .header-title .CPic div {
+        max-height: 40px;
+    }
+    #contentHeader {
+        padding: 0;
+    }
+    #HeaderBlackBar {
+        right: 15px;
+    }
+    .footerInfo {
+        padding-top: 10px;
+    }
+    .footerInfo,
+    .footerCopyright {
+        text-align: left;
+        color: #fff;
+    }
+    .SearchMenu {
+        text-align: center;
+    }
+}
+
+@media (min-width: 992px)
+/* Medium devices (desktops) */
+
+{
+    .subHeader-logo,
+    .rowMenuBot {
+        display: none;
+    }
+    #rowMenuBot .navbar-left a {
+        margin-right: 30px;
+        padding: 0 0 8px 0;
+        color: rgb(25, 25, 25);
+        font-size: 1.15em;
+        font-weight: 400;
+    }
+    #rowMenuTop a,
+    #rowMenuBot a {
+        border-bottom-width: 2px;
+        border-bottom-style: solid;
+        border-bottom-color: transparent;
+    }
+    #rowMenuTop a:hover {
+        border-bottom-color: #e8e8e8;
+    }
+    #rowMenuBot a:hover {
+        border-bottom-color: rgb(25, 25, 25);
+    }
+    #SearchBox {
+        display: none;
+    }
+    #SearchBox a {
+        color: #fff;
+    }
+    #SearchBox a:hover {
+        border-bottom: none;
+        text-decoration: underline;
+    }
+    .headToolBar {
+        display: block;
+    }
+    .header-logo .img-logo,
+    .subHeader-logo .sub-logo {
+        height: 115px;
+        margin: 10px 10px 10px 0px;
+    }
+}
+
+@media (min-width: 1200px) {
+    #rowMenuTop .navbar-right a {
+        margin-left: 30px;
+    }
+}
+
+@media (max-width: 1199px) {
+    #rowMenuTop .navbar-right a {
+        margin-left: 15px;
+        font-size: 0.85em;
+    }
+    #rowMenuBot .navbar-left a {
+        margin-right: 25px;
+    }
+    .headToolBar {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 650px) {
+    .header-title .CPic div {
+        max-height: 36px;
+    }
+}

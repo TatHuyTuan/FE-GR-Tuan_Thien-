@@ -1,0 +1,86 @@
+#rowHeaderSub.compact .img-logo {
+  height: 40px;
+}
+#rowHeaderSub.compact .text-logo {
+  height: 0 !important;
+}
+.img-logo,
+.text-logo {
+  transition: height 0.2s;
+}
+.Nut {
+  display: inline-block;
+}
+.SearchImg {
+  background: transparent;
+  border: none;
+}
+.fa-circle-play {
+  pointer-events: none;
+}
+@media (max-width: 991px) {
+  #rowHeaderSub {
+    max-height: 100dvh;
+    overflow: auto;
+    overflow-x: hidden;
+  }
+  .subimg-logo {
+    max-width: 68vw;
+    height: auto;
+  }
+  #rowMenuBot .navbar-toggler {
+    background: #284f9e;
+  }
+  #TimeLineImage {
+    margin-top: 100px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+.searchToggle {
+  cursor: pointer;
+  color: white;
+  background: none;
+  border: none;
+}
+.desktopSearch {
+  position: fixed;
+  top: 45px;
+  right: 3vw;
+  display: flex;
+  padding: 12px;
+  background: white;
+  box-shadow: 0 5px 22px #05265338;
+}
+.desktopSearch input {
+  padding: 8px;
+  border: 1px solid #adc1da;
+  color: #142f58;
+}
+.desktopSearch button {
+  border: 0;
+  padding: 0 18px;
+  background: #284f9e;
+  color: white;
+}
+#KDCL button {
+  color: white;
+}
+#KDCL button[aria-current="true"] span {
+  background: #efbb35;
+}
+#TimeLineImage {
+  margin-top: 226px;
+}
+@media (max-width: 991px) {
+  #TimeLineImage {
+    margin-top: 106px;
+  }
+  .subHeader-logo .subimg-logo {
+    height: auto;
+    max-height: 60px;
+  }
+}

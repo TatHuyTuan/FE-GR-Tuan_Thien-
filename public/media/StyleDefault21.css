@@ -1,0 +1,336 @@
+﻿/*@font-face {
+    font-family: FibraAltSemiBold;
+    src: url("/ViewPage/LHUVNB4/_assets/FibraAlt-SemiBold.otf") format("opentype");
+}
+
+@font-face {
+    font-family: FibraUltraBold;
+    font-weight: bold;
+    src: url("/ViewPage/LHUVNB4/_assets/Fibra-UltraBold.otf") format("opentype");
+}*/
+
+
+/*================================================*/
+
+
+/*                   General                      */
+
+
+/*================================================*/
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+a:hover {
+    border-bottom-width: 1px;
+    border-bottom-style: dotted;
+    text-decoration: none;
+}
+
+
+/*==== Dinh dang tong quat ==============================================================================================================*/
+
+.no-hover {
+    border: none !important;
+}
+
+
+/*==================================================================================================================*/
+
+
+/*------------------------------------------------*/
+
+
+/*              IMAGE - Responsive                */
+
+
+/*------------------------------------------------*/
+
+.NImg {
+    position: relative;
+}
+
+.NImg:before {
+    content: "";
+    display: block;
+    padding-top: 60%;
+}
+
+.NImg>a {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.NImg>a,
+.ImageBox>div,
+.CPic>div,
+.CIco>div {
+    display: block;
+    border-bottom: 0;
+    max-width: 100%;
+    width: 100%;
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+
+.CPic>div {
+    height: 60px;
+}
+
+.CIco>div {
+    height: 32px;
+}
+
+.CIco {
+    color: #fff;
+}
+
+
+/*==================================================================================================================*/
+
+.NewsList .NTitle {
+    line-height: 1.4em !important;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-size: 1.0em !important;
+}
+
+.view-more {
+    font-style: italic;
+    font-size: 0.9em;
+    text-align: right;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 767px) {
+    .NewsList li {
+        clear: both;
+        display: table;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .NewsList .NImg {
+        display: table-cell;
+        width: 50%;
+        vertical-align: top;
+    }
+    .NewsList .NTitle {
+        display: table-cell;
+        vertical-align: top;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding-left: 10px;
+    }
+}
+
+
+/*==================================================================================================================*/
+
+h1 {
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-weight: 300;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-weight: 300;
+    font-size: 2.6em;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h3.CName {
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 1.4em;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border-bottom: 0px solid #d5d0c0;
+}
+
+h4.CName,
+h4.CName a {
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-size: 1.2em;
+    line-height: 1em;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    color: #820000;
+}
+
+h5.CName,
+h5.CName a {
+    font-family: 'Source Sans Pro', Arial, sans-serif;
+    font-size: 1.1em;
+    line-height: 1em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #820000;
+}
+
+
+/*==================================================================================================================*/
+
+.Carousel img {
+    height: auto;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+}
+
+.Carousel>* {
+    display: none;
+}
+
+.Carousel p {
+    margin: 0;
+}
+
+.Carousel>:first-child {
+    display: block;
+}
+
+.Carousel>.owl-wrapper-outer {
+    display: block;
+}
+
+
+/*=============== Chieu cao noi dung lanh dao ======================*/
+
+.nd {
+    min-height: 80px;
+}
+
+
+/*=============== button tuyen sinh ======================*/
+
+.btn-dangkyuudai {
+    position: absolute;
+    bottom: 7%;
+    right: 16%;
+}
+
+.btn-dangkyuudai a {
+    background-color: #e60909;
+    border: 3px solid #fff;
+    font-size: 1.1rem;
+    letter-spacing: 1.5px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.btn-dangkyuudai a:hover {
+    color: #000;
+    background-color: #FDC830;
+}
+
+.btn-action {
+    border-radius: 36px !important;
+    text-decoration: none;
+    color: #fff;
+    padding: 0.5rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+div .btn-dangkyuudai a:hover {
+    border: 3px solid #fff;
+}
+
+.btn-dangkyuudai2 {
+    display: none;
+}
+
+
+/*=============== Banner ======================*/
+
+#TimeLineImage,
+.mobile-fluid {
+    margin-top: 220px;
+}
+
+@media (max-width: 999px) {
+    #TimeLineImage,
+    .mobile-fluid {
+        margin-top: 140px;
+    }
+}
+
+@media (max-width: 767px) {
+    #TimeLineImage,
+    .mobile-fluid {
+        margin-top: 140px;
+    }
+}
+
+
+/*=============== Responsive ======================*/
+
+@media (max-width: 1150px) {
+    .btn-dangkyuudai {
+        position: absolute;
+        bottom: 7%;
+        right: 10%;
+    }
+    .btn-dangkyuudai a {
+        border: 1px solid #fff;
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+    .btn-action {
+        border-radius: 10px !important;
+        padding: 0.1rem 0.5rem;
+        font-size: 0.8rem;
+    }
+    div .btn-dangkyuudai a:hover {
+        border: 1px solid #fff;
+    }
+}
+
+
+/*==================================================================================================================*/
+
+@media (max-width: 767px) {
+    .NewsDetail .NContent * {
+        max-width: 100% !important;
+    }
+    .NewsDetail .NContent table {
+        width: 100% !important;
+    }
+    .btn-dangkyuudai {
+        display: none;
+    }
+    .btn-dangkyuudai2 {
+        position: static;
+        margin-top: 30px;
+        text-align: center;
+        padding: 10px 40px;
+        display: block;
+    }
+    .btn-dangkyuudai2 a {
+        background-color: #e60909;
+        border: 3px solid #fff;
+        font-size: 1.25rem;
+        letter-spacing: 1.5px;
+        color: #fff;
+        font-weight: 500;
+        padding: 8px 0;
+        ;
+    }
+    div .btn-dangkyuudai2 a:hover {
+        border: 3px solid #fff;
+    }
+}
